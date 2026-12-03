@@ -1,0 +1,22 @@
+{
+  "name": "extractai-document-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "postinstall": "node scripts/copy-ocr-assets.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.449",
+    "tesseract.js": "^6.0.1",
+    "@tesseract.js-data/eng": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.8"
+  }
+}

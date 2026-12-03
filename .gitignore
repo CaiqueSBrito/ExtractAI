@@ -1,0 +1,4 @@
+node_modules/
+public/ocr/
+dist/
+.DS_Store
