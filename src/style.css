@@ -297,8 +297,22 @@ h1 em {
 }
 .actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   padding: 13px 22px 0;
+}
+.actions .vision {
+  flex-basis: 100%;
+  background: #315e52;
+}
+.actions a.vision {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+.actions .vision:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
 }
 .export {
   height: 39px;

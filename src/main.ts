@@ -5,16 +5,32 @@ import {
   validateFile,
   type Invoice,
 } from "./parser";
-import { previewDocument, readDocument } from "./ocr";
+import { firstPageJpeg, previewDocument, readDocument } from "./ocr";
 const app = document.querySelector<HTMLDivElement>("#app")!;
 let current: Invoice | null = null,
   source = "./sample-invoice.svg",
   docName = "Northline invoice · sample",
   runId = 0,
-  previewUrl: string | null = null;
-app.innerHTML = `<header><a class="wordmark" href="#" aria-label="ExtractAI home"><span class="mark">E</span> extract<span>ai</span></a><span class="header-note">DOCUMENT EVIDENCE STUDIO <i></i> LOCAL PROCESSING</span></header><main><section class="intro"><div><div class="eyebrow">FIELD NOTE 01 <span> / </span> ACCOUNTS PAYABLE</div><h1>Read the paper.<br><em>Keep the proof.</em></h1></div><div class="intro-copy">A document extraction bench for invoices and receipts. Every field stays editable, every value stays tied to its source.</div></section><section class="toolbar"><div class="doc-label"><span class="live"></span><span id="docname">Northline invoice · sample</span></div><label class="upload">＋ Add document<input id="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff,application/pdf,image/*"></label><button id="sample" class="quiet">Load sample</button><span class="local-tag">● ON-DEVICE OCR</span></section><section class="workspace"><article class="paper-panel"><div class="panel-heading"><div><span class="eyebrow">01 / SOURCE</span><h2>Document image</h2></div><span id="source-type" class="micro">RENDERED INVOICE</span></div><div class="paper-stage" id="paper"><img id="preview" src="./sample-invoice.svg" alt="Sample invoice from Northline Studio to Juniper House Cafe"></div><div class="paper-foot"><span>Original file · <span id="file-meta">SVG specimen</span></span><span>Review before export <b>↗</b></span></div></article><article class="extract-panel"><div class="panel-heading"><div><span class="eyebrow">02 / EXTRACTED RECORD</span><h2>Invoice details</h2></div><span id="confidence" class="confidence">READY</span></div><div class="status-line" id="status"><span class="status-dot"></span><span>Preparing sample…</span></div><div class="fields" id="fields"></div><div id="flags" class="flags"></div><div class="actions"><button id="json" disabled class="export">Export JSON <span>↗</span></button><button id="csv" disabled class="export secondary">Export CSV <span>↗</span></button></div><p class="privacy">Files are processed in this browser. Nothing is uploaded or retained after you leave.</p></article></section><footer><span>EXTRACTAI <span class="muted">/</span> PAPER TO STRUCTURE</span><span>PDF TEXT + TESSERACT OCR <span class="muted">·</span> ENGLISH MODEL</span></footer></main>`;
+  previewUrl: string | null = null,
+  visionRun = 0,
+  visionController: AbortController | null = null,
+  visionReady = false;
+app.innerHTML = `<header><a class="wordmark" href="#" aria-label="ExtractAI home"><span class="mark">E</span> extract<span>ai</span></a><span class="header-note">DOCUMENT EVIDENCE STUDIO <i></i> LOCAL PROCESSING</span></header><main><section class="intro"><div><div class="eyebrow">FIELD NOTE 01 <span> / </span> ACCOUNTS PAYABLE</div><h1>Read the paper.<br><em>Keep the proof.</em></h1></div><div class="intro-copy">A document extraction bench for invoices and receipts. Every field stays editable, every value stays tied to its source.</div></section><section class="toolbar"><div class="doc-label"><span class="live"></span><span id="docname">Northline invoice · sample</span></div><label class="upload">＋ Add document<input id="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff,application/pdf,image/*"></label><button id="sample" class="quiet">Load sample</button><span class="local-tag">● ON-DEVICE OCR</span></section><section class="workspace"><article class="paper-panel"><div class="panel-heading"><div><span class="eyebrow">01 / SOURCE</span><h2>Document image</h2></div><span id="source-type" class="micro">RENDERED INVOICE</span></div><div class="paper-stage" id="paper"><img id="preview" src="./sample-invoice.svg" alt="Sample invoice from Northline Studio to Juniper House Cafe"></div><div class="paper-foot"><span>Original file · <span id="file-meta">SVG specimen</span></span><span>Review before export <b>↗</b></span></div></article><article class="extract-panel"><div class="panel-heading"><div><span class="eyebrow">02 / EXTRACTED RECORD</span><h2>Invoice details</h2></div><span id="confidence" class="confidence">READY</span></div><div class="status-line" id="status"><span class="status-dot"></span><span>Preparing sample…</span></div><div class="fields" id="fields"></div><div id="flags" class="flags"></div><div class="actions"><button id="vision" class="export vision">Extract with Gemini</button><button id="json" disabled class="export">Export JSON <span>↗</span></button><button id="csv" disabled class="export secondary">Export CSV <span>↗</span></button></div><p class="privacy">Files stay on this device unless you choose Gemini extraction. That sends a JPEG of this document’s first page to the configured OpenRouter endpoint.</p></article></section><footer><span>EXTRACTAI <span class="muted">/</span> PAPER TO STRUCTURE</span><span>PDF TEXT + TESSERACT OCR <span class="muted">·</span> ENGLISH MODEL</span></footer></main>`;
 const $ = <T extends HTMLElement = HTMLElement>(s: string) =>
   document.querySelector<T>(s)!;
+const visionUrl = import.meta.env.VITE_AI_URL as string | undefined;
+const visionButton = $<HTMLButtonElement>("#vision");
+visionButton.disabled = !visionUrl || !visionReady;
+if (visionUrl) {
+  visionButton.title = "Send only this document's first page to Gemini through OpenRouter";
+} else {
+  const link = document.createElement("a");
+  link.className = "export vision";
+  link.href = "https://caiquesbrito-ai.higgsfield.app/ExtractAI/";
+  link.textContent = "Open Gemini version (sign in)";
+  visionButton.replaceWith(link);
+  $(".privacy").textContent = "OCR runs on this device. If you open the Gemini version, select your document again there. No files transfer between sites.";
+}
 function updateChecks(data: Invoice) {
   $("#confidence").textContent = `${data.confidence}% FIELD SCORE`;
   $("#confidence").className =
@@ -24,7 +40,7 @@ function updateChecks(data: Invoice) {
     : '<div class="verified">✓ Required values look consistent</div>';
   const busy =
     !data.vendor && !data.date && !data.reference && data.total === null;
-  for (const btn of document.querySelectorAll<HTMLButtonElement>(".export"))
+  for (const btn of document.querySelectorAll<HTMLButtonElement>("#csv, #json"))
     btn.disabled = busy;
 }
 function render(data: Invoice) {
@@ -69,7 +85,85 @@ function escapeHtml(s: string) {
       ]!,
   );
 }
+async function extractWithGemini() {
+  if (!visionUrl || !current) return;
+  if (
+    !window.confirm(
+      "Gemini extraction sends a JPEG image of this document's first page to OpenRouter. Continue?",
+    )
+  )
+    return;
+
+  const documentRun = runId;
+  visionController?.abort();
+  visionController = new AbortController();
+  const controller = visionController;
+  const requestRun = ++visionRun;
+  visionButton.disabled = true;
+  $("#status").innerHTML =
+    '<span class="status-dot"></span><span>Preparing first page for Gemini…</span>';
+  try {
+    const image = await firstPageJpeg(source);
+    if (documentRun !== runId || requestRun !== visionRun) return;
+    const form = new FormData();
+    form.append("task", "extract");
+    form.append("image", image, "first-page.jpg");
+    const response = await fetch(visionUrl, {
+      method: "POST",
+      body: form,
+      signal: AbortSignal.any([controller.signal, AbortSignal.timeout(25_000)]),
+    });
+    if (!response.ok) throw new Error(`Gemini request failed (${response.status}).`);
+    const payload: unknown = await response.json();
+    if (
+      !payload ||
+      typeof payload !== "object" ||
+      !("result" in payload) ||
+      !payload.result ||
+      typeof payload.result !== "object"
+    )
+      throw new Error("Gemini returned an invalid response.");
+    const result = payload.result as Record<string, unknown>;
+    const stringKeys = ["vendor", "date", "reference", "currency"] as const;
+    const numberKeys = ["subtotal", "tax", "total"] as const;
+    if (
+      stringKeys.some((key) => typeof result[key] !== "string") ||
+      numberKeys.some(
+        (key) =>
+          result[key] !== null &&
+          (typeof result[key] !== "number" || !Number.isFinite(result[key])),
+      )
+    )
+      throw new Error("Gemini returned invalid invoice fields.");
+    if (documentRun !== runId || requestRun !== visionRun) return;
+    const data = validateInvoice({
+      vendor: result.vendor as string,
+      date: result.date as string,
+      reference: result.reference as string,
+      currency: result.currency as string,
+      subtotal: result.subtotal as number | null,
+      tax: result.tax as number | null,
+      total: result.total as number | null,
+    });
+    render(data);
+    const model = "model" in payload && typeof payload.model === "string" ? payload.model : "Gemini";
+    const cost = "cost_usd" in payload && typeof payload.cost_usd === "number" ? ` · $${payload.cost_usd.toFixed(7)}` : "";
+    $("#status").innerHTML =
+      `<span class="status-dot"></span><span>Gemini extraction complete · ${escapeHtml(model + cost)}</span>`;
+  } catch (err) {
+    if (documentRun !== runId || requestRun !== visionRun) return;
+    $("#status").innerHTML =
+      `<span class="status-dot error"></span><span>${escapeHtml(err instanceof Error ? err.message : "Gemini extraction failed. Local results are unchanged.")}</span>`;
+  } finally {
+    if (documentRun === runId && requestRun === visionRun)
+      visionButton.disabled = !visionUrl || !visionReady;
+  }
+}
 async function sample() {
+  visionRun++;
+  visionController?.abort();
+  visionReady = false;
+  visionButton.disabled = true;
   const sampleRun = ++runId;
   source = "./sample-invoice.svg";
   docName = "Northline invoice · sample";
@@ -99,6 +193,10 @@ async function sample() {
     );
 }
 async function handleFile(file: File) {
+  visionRun++;
+  visionController?.abort();
+  visionReady = false;
+  visionButton.disabled = true;
   const run = ++runId;
   const issue = validateFile(file);
   if (issue) {
@@ -142,11 +240,13 @@ async function handleFile(file: File) {
     flags: ["Extracting fields…"],
   });
   try {
-    source = await previewDocument(file);
+    const preview = await previewDocument(file);
     if (run !== runId) {
-      if (source.startsWith("blob:")) URL.revokeObjectURL(source);
+      if (preview.startsWith("blob:")) URL.revokeObjectURL(preview);
       return;
     }
+    source = preview;
+    visionReady = true;
     if (source.startsWith("blob:")) previewUrl = source;
     $<HTMLImageElement>("#preview").src = source;
     $<HTMLImageElement>("#preview").alt = `Preview of ${file.name}`;
@@ -156,11 +256,13 @@ async function handleFile(file: File) {
           `<span class="status-dot"></span><span>${escapeHtml(message)}${p ? ` · ${p}%` : ""}</span>`;
     });
     if (run !== runId) return;
+    visionButton.disabled = !visionUrl;
     render(parseInvoice(text));
     $("#status").innerHTML =
       `<span class="status-dot"></span><span>Extraction complete · ${text.trim().length.toLocaleString()} characters read</span>`;
   } catch (err) {
     if (run !== runId) return;
+    visionButton.disabled = !visionUrl || !visionReady;
     render({
       vendor: "",
       date: "",
@@ -176,6 +278,7 @@ async function handleFile(file: File) {
       `<span class="status-dot error"></span><span>${escapeHtml(err instanceof Error ? err.message : "Could not read this document.")}</span>`;
   }
 }
+visionButton.addEventListener("click", () => void extractWithGemini());
 sample();
 $("#sample").addEventListener("click", sample);
 $("#file").addEventListener("change", (e) => {

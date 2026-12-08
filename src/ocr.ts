@@ -48,6 +48,36 @@ export async function previewDocument(file: File): Promise<string> {
     await pdf.destroy();
   }
 }
+export async function firstPageJpeg(source: string): Promise<Blob> {
+  const image = new Image();
+  const canvas = document.createElement("canvas");
+  try {
+    image.src = source;
+    await image.decode();
+    const context = canvas.getContext("2d");
+    if (!context) throw new Error("Could not prepare the first page image.");
+
+    const maxBytes = 1_500_000;
+    let scale = Math.min(
+      1,
+      1800 / Math.max(image.naturalWidth, image.naturalHeight),
+    );
+    for (let attempt = 0; attempt < 8; attempt++) {
+      canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+      canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+      const { promise, resolve } = Promise.withResolvers<Blob | null>();
+      canvas.toBlob(resolve, "image/jpeg", Math.max(0.35, 0.9 - attempt * 0.08));
+      const blob = await promise;
+      if (blob && blob.size <= maxBytes) return blob;
+      scale *= 0.75;
+    }
+    throw new Error("Could not compress the first page below 1.5 MB.");
+  } finally {
+    canvas.width = canvas.height = 0;
+    image.src = "";
+  }
+}
 export async function readDocument(
   file: File,
   onProgress: (message: string, percent: number) => void,
