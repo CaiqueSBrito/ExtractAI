@@ -1,0 +1,186 @@
+{
+ "model": "google/gemini-2.5-flash-lite",
+ "vision_started_at": "2026-12-30T19:27:30.070Z",
+ "ocr": {
+  "all": {
+   "documents": 48,
+   "errors": 0,
+   "fields": 308,
+   "correct": 137,
+   "money": 128,
+   "money_correct": 58,
+   "absent": 28,
+   "invented": 0,
+   "complete": 2,
+   "wrong_by_field": {
+    "vendor": 31,
+    "date": 36,
+    "reference": 18,
+    "currency": 16,
+    "subtotal": 20,
+    "tax": 26,
+    "total": 24
+   },
+   "median_ms": 215
+  },
+  "clean": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 60,
+   "money": 32,
+   "money_correct": 29,
+   "absent": 7,
+   "invented": 0,
+   "complete": 1,
+   "wrong_by_field": {
+    "vendor": 6,
+    "date": 7,
+    "reference": 1,
+    "subtotal": 1,
+    "tax": 1,
+    "total": 1
+   },
+   "median_ms": 215,
+   "character_error_rate": 0.0393
+  },
+  "noisy": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 1,
+   "money": 32,
+   "money_correct": 0,
+   "absent": 7,
+   "invented": 0,
+   "complete": 0,
+   "wrong_by_field": {
+    "vendor": 12,
+    "date": 11,
+    "reference": 9,
+    "currency": 12,
+    "subtotal": 10,
+    "tax": 10,
+    "total": 12
+   },
+   "median_ms": 685,
+   "character_error_rate": 0.665
+  },
+  "rotated": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 46,
+   "money": 32,
+   "money_correct": 19,
+   "absent": 7,
+   "invented": 0,
+   "complete": 1,
+   "wrong_by_field": {
+    "vendor": 7,
+    "reference": 2,
+    "date": 7,
+    "subtotal": 4,
+    "tax": 5,
+    "total": 4,
+    "currency": 2
+   },
+   "median_ms": 193,
+   "character_error_rate": 0.0782
+  },
+  "low_resolution": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 30,
+   "money": 32,
+   "money_correct": 10,
+   "absent": 7,
+   "invented": 0,
+   "complete": 0,
+   "wrong_by_field": {
+    "vendor": 6,
+    "date": 11,
+    "reference": 6,
+    "subtotal": 5,
+    "tax": 10,
+    "currency": 2,
+    "total": 7
+   },
+   "median_ms": 125,
+   "character_error_rate": 0.2564
+  }
+ },
+ "vision": {
+  "all": {
+   "documents": 48,
+   "errors": 0,
+   "fields": 308,
+   "correct": 307,
+   "money": 128,
+   "money_correct": 128,
+   "absent": 28,
+   "invented": 13,
+   "complete": 34,
+   "wrong_by_field": {
+    "currency": 1
+   },
+   "median_ms": 1299
+  },
+  "clean": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 77,
+   "money": 32,
+   "money_correct": 32,
+   "absent": 7,
+   "invented": 3,
+   "complete": 9,
+   "wrong_by_field": {},
+   "median_ms": 1233
+  },
+  "noisy": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 77,
+   "money": 32,
+   "money_correct": 32,
+   "absent": 7,
+   "invented": 4,
+   "complete": 8,
+   "wrong_by_field": {},
+   "median_ms": 1690
+  },
+  "rotated": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 77,
+   "money": 32,
+   "money_correct": 32,
+   "absent": 7,
+   "invented": 4,
+   "complete": 8,
+   "wrong_by_field": {},
+   "median_ms": 1324
+  },
+  "low_resolution": {
+   "documents": 12,
+   "errors": 0,
+   "fields": 77,
+   "correct": 76,
+   "money": 32,
+   "money_correct": 32,
+   "absent": 7,
+   "invented": 2,
+   "complete": 9,
+   "wrong_by_field": {
+    "currency": 1
+   },
+   "median_ms": 925
+  },
+  "cost_usd": 0.00342
+ }
+}

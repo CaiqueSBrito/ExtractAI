@@ -1,0 +1,1350 @@
+{
+ "model": "google/gemini-2.5-flash-lite",
+ "started_at": "2026-12-30T19:27:30.070Z",
+ "rows": [
+  {
+   "image": "01-clean.jpg",
+   "content": "{\n  \"vendor\": \"Northline Studio Ltd\",\n  \"date\": \"2026-03-14\",\n  \"reference\": \"INV-3104\",\n  \"currency\": \"USD\",\n  \"subtotal\": 480.00,\n  \"tax\": 38.40,\n  \"total\": 518.40\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1368
+  },
+  {
+   "image": "01-noisy.jpg",
+   "content": "{\n  \"vendor\": \"Northline Studio Ltd\",\n  \"date\": \"2026-03-14\",\n  \"reference\": \"INV-3104\",\n  \"currency\": \"USD\",\n  \"subtotal\": 480.00,\n  \"tax\": 38.40,\n  \"total\": 518.40\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 2012
+  },
+  {
+   "image": "01-rotated.jpg",
+   "content": "{\n  \"vendor\": \"Northline Studio Ltd\",\n  \"date\": \"2026-03-14\",\n  \"reference\": \"INV-3104\",\n  \"currency\": \"USD\",\n  \"subtotal\": 480.00,\n  \"tax\": 38.40,\n  \"total\": 518.40\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1345
+  },
+  {
+   "image": "01-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"Northline Studio Ltd\",\n  \"date\": \"2026-03-14\",\n  \"reference\": \"INV-3104\",\n  \"currency\": \"USD\",\n  \"subtotal\": 480.00,\n  \"tax\": 38.40,\n  \"total\": 518.40\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 978
+  },
+  {
+   "image": "02-clean.jpg",
+   "content": "{\n  \"vendor\": \"Harbor Works\",\n  \"date\": \"2026-05-27\",\n  \"reference\": \"HW/2026/118\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1250.00,\n  \"tax\": 250.00,\n  \"total\": 1500.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 94,
+    "total_tokens": 460,
+    "cost": 0.0000742,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000742,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000376
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1322
+  },
+  {
+   "image": "02-noisy.jpg",
+   "content": "{\n  \"vendor\": \"Harbor Works\",\n  \"date\": \"2026-05-27\",\n  \"reference\": \"HW/2026/118\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1250.00,\n  \"tax\": 250.00,\n  \"total\": 1500.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 94,
+    "total_tokens": 460,
+    "cost": 0.0000742,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000742,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000376
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1979
+  },
+  {
+   "image": "02-rotated.jpg",
+   "content": "{\n  \"vendor\": \"Harbor Works\",\n  \"date\": \"2026-05-27\",\n  \"reference\": \"HW/2026/118\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1250.00,\n  \"tax\": 250.00,\n  \"total\": 1500.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 95,
+    "total_tokens": 461,
+    "cost": 0.0000746,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000746,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000038
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1370
+  },
+  {
+   "image": "02-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"Harbor Works\",\n  \"date\": \"2026-05-27\",\n  \"reference\": \"HW/2026/118\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 1250.00,\n  \"tax\": 250.00,\n  \"total\": 1500.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 95,
+    "total_tokens": 461,
+    "cost": 0.0000746,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000746,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000038
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 964
+  },
+  {
+   "image": "03-clean.jpg",
+   "content": "{\n  \"vendor\": \"Juniper House GmbH\",\n  \"date\": \"2026-07-19\",\n  \"reference\": \"2026-0077\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1840.50,\n  \"tax\": 349.70,\n  \"total\": 2190.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 94,
+    "total_tokens": 460,
+    "cost": 0.0000742,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000742,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000376
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1230
+  },
+  {
+   "image": "03-noisy.jpg",
+   "content": "{\n  \"vendor\": \"Juniper House GmbH\",\n  \"date\": \"2026-07-19\",\n  \"reference\": \"2026-0077\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1840.50,\n  \"tax\": 349.70,\n  \"total\": 2190.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 96,
+    "total_tokens": 462,
+    "cost": 0.000075,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000075,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1822
+  },
+  {
+   "image": "03-rotated.jpg",
+   "content": "{\n  \"vendor\": \"Juniper House GmbH\",\n  \"date\": \"2026-07-19\",\n  \"reference\": \"2026-0077\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1840.50,\n  \"tax\": 349.70,\n  \"total\": 2190.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 96,
+    "total_tokens": 462,
+    "cost": 0.000075,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000075,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1527
+  },
+  {
+   "image": "03-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"Juniper House GmbH\",\n  \"date\": \"2026-07-19\",\n  \"reference\": \"2026-0077\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 1840.50,\n  \"tax\": 349.70,\n  \"total\": 2190.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 96,
+    "total_tokens": 462,
+    "cost": 0.000075,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000075,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 995
+  },
+  {
+   "image": "04-clean.jpg",
+   "content": "{\n  \"vendor\": \"Cedar & Finch\",\n  \"date\": \"2025-11-30\",\n  \"reference\": \"CF-90812\",\n  \"currency\": \"USD\",\n  \"subtotal\": 96.25,\n  \"tax\": 7.94,\n  \"total\": 104.19\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1308
+  },
+  {
+   "image": "04-noisy.jpg",
+   "content": "{\n  \"vendor\": \"Cedar & Finch\",\n  \"date\": \"2025-11-30\",\n  \"reference\": \"CF-90812\",\n  \"currency\": \"USD\",\n  \"subtotal\": 96.25,\n  \"tax\": 7.94,\n  \"total\": 104.19\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1902
+  },
+  {
+   "image": "04-rotated.jpg",
+   "content": "{\n  \"vendor\": \"Cedar & Finch\",\n  \"date\": \"2025-11-30\",\n  \"reference\": \"CF-90812\",\n  \"currency\": \"USD\",\n  \"subtotal\": 96.25,\n  \"tax\": 7.94,\n  \"total\": 104.19\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1570
+  },
+  {
+   "image": "04-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"Cedar & Finch\",\n  \"date\": \"2025-11-30\",\n  \"reference\": \"CF-90812\",\n  \"currency\": \"USD\",\n  \"subtotal\": 96.25,\n  \"tax\": 7.94,\n  \"total\": 104.19\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1242
+  },
+  {
+   "image": "05-clean.jpg",
+   "content": "{\n  \"vendor\": \"Atlas Print Co.\",\n  \"date\": \"2026-01-22\",\n  \"reference\": \"\",\n  \"currency\": \"USD\",\n  \"subtotal\": 310.00,\n  \"tax\": 24.80,\n  \"total\": 334.80\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 80,
+    "total_tokens": 446,
+    "cost": 0.0000686,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000686,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000032
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1257
+  },
+  {
+   "image": "05-noisy.jpg",
+   "content": "{\n  \"vendor\": \"Atlas Print Co.\",\n  \"date\": \"2026-01-22\",\n  \"reference\": \"INVOICE\",\n  \"currency\": \"USD\",\n  \"subtotal\": 310.00,\n  \"tax\": 24.80,\n  \"total\": 334.80\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 86,
+    "total_tokens": 452,
+    "cost": 0.000071,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000071,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1878
+  },
+  {
+   "image": "05-rotated.jpg",
+   "content": "{\n  \"vendor\": \"Atlas Print Co.\",\n  \"date\": \"2026-01-22\",\n  \"reference\": \"INVOICE\",\n  \"currency\": \"USD\",\n  \"subtotal\": 310.00,\n  \"tax\": 24.80,\n  \"total\": 334.80\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 86,
+    "total_tokens": 452,
+    "cost": 0.000071,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000071,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1239
+  },
+  {
+   "image": "05-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"Atlas Print Co.\",\n  \"date\": \"2026-01-22\",\n  \"reference\": \"\",\n  \"currency\": \"USD\",\n  \"subtotal\": 310.00,\n  \"tax\": 24.80,\n  \"total\": 334.80\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 80,
+    "total_tokens": 446,
+    "cost": 0.0000686,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000686,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000032
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 936
+  },
+  {
+   "image": "06-clean.jpg",
+   "content": "{\n  \"vendor\": \"Bellweather Design\",\n  \"date\": \"2026-02-16\",\n  \"reference\": \"BD-441\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 640.00,\n  \"tax\": null,\n  \"total\": 640.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 83,
+    "total_tokens": 449,
+    "cost": 0.0000698,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000698,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000332
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1314
+  },
+  {
+   "image": "06-noisy.jpg",
+   "content": "{\n  \"vendor\": \"Bellweather Design\",\n  \"date\": \"2026-02-16\",\n  \"reference\": \"BD-441\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 640.00,\n  \"tax\": null,\n  \"total\": 640.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 82,
+    "total_tokens": 448,
+    "cost": 0.0000694,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000694,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000328
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1974
+  },
+  {
+   "image": "06-rotated.jpg",
+   "content": "{\n  \"vendor\": \"Bellweather Design\",\n  \"date\": \"2026-02-16\",\n  \"reference\": \"BD-441\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 640.00,\n  \"tax\": null,\n  \"total\": 640.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 83,
+    "total_tokens": 449,
+    "cost": 0.0000698,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000698,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000332
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1299
+  },
+  {
+   "image": "06-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"Bellweather Design\",\n  \"date\": \"2026-02-16\",\n  \"reference\": \"BD-441\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 640.00,\n  \"tax\": null,\n  \"total\": 640.00\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 82,
+    "total_tokens": 448,
+    "cost": 0.0000694,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000694,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000328
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1032
+  },
+  {
+   "image": "07-clean.jpg",
+   "content": "{\n  \"vendor\": \"CORNER STREET COFFEE\",\n  \"date\": \"2026-04-18\",\n  \"reference\": \"004518\",\n  \"currency\": \"USD\",\n  \"subtotal\": 13.50,\n  \"tax\": 1.18,\n  \"total\": 14.68\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1284
+  },
+  {
+   "image": "07-noisy.jpg",
+   "content": "{\n  \"vendor\": \"CORNER STREET COFFEE\",\n  \"date\": \"2026-04-18\",\n  \"reference\": \"004518\",\n  \"currency\": \"USD\",\n  \"subtotal\": 13.50,\n  \"tax\": 1.18,\n  \"total\": 14.68\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1648
+  },
+  {
+   "image": "07-rotated.jpg",
+   "content": "{\n  \"vendor\": \"CORNER STREET COFFEE\",\n  \"date\": \"2026-04-18\",\n  \"reference\": \"004518\",\n  \"currency\": \"USD\",\n  \"subtotal\": 13.50,\n  \"tax\": 1.18,\n  \"total\": 14.68\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 88,
+    "total_tokens": 454,
+    "cost": 0.0000718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000718,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000352
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1411
+  },
+  {
+   "image": "07-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"CORNER STREET COFFEE\",\n  \"date\": \"2026-04-18\",\n  \"reference\": \"004518\",\n  \"currency\": \"USD\",\n  \"subtotal\": 13.50,\n  \"tax\": 1.18,\n  \"total\": 14.68\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 88,
+    "total_tokens": 454,
+    "cost": 0.0000718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000718,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000352
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 880
+  },
+  {
+   "image": "08-clean.jpg",
+   "content": "{\n  \"vendor\": \"MERCADO AZUL\",\n  \"date\": \"2026-06-21\",\n  \"reference\": \"88120\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 27.40,\n  \"tax\": 5.75,\n  \"total\": 33.15\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1159
+  },
+  {
+   "image": "08-noisy.jpg",
+   "content": "{\n  \"vendor\": \"MERCADO AZUL\",\n  \"date\": \"2026-06-21\",\n  \"reference\": \"88120\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 27.40,\n  \"tax\": 5.75,\n  \"total\": 33.15\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 86,
+    "total_tokens": 452,
+    "cost": 0.000071,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000071,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1635
+  },
+  {
+   "image": "08-rotated.jpg",
+   "content": "{\n  \"vendor\": \"MERCADO AZUL\",\n  \"date\": \"2026-06-21\",\n  \"reference\": \"88120\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 27.40,\n  \"tax\": 5.75,\n  \"total\": 33.15\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 86,
+    "total_tokens": 452,
+    "cost": 0.000071,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000071,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1161
+  },
+  {
+   "image": "08-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"MERCADO AZUL\",\n  \"date\": \"2026-06-21\",\n  \"reference\": \"88120\",\n  \"currency\": \"EUR\",\n  \"subtotal\": 27.40,\n  \"tax\": 5.75,\n  \"total\": 33.15\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 86,
+    "total_tokens": 452,
+    "cost": 0.000071,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000071,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 828
+  },
+  {
+   "image": "09-clean.jpg",
+   "content": "{\n  \"vendor\": \"PINE HARDWARE\",\n  \"date\": \"2026-08-29\",\n  \"reference\": \"T-20931\",\n  \"currency\": \"USD\",\n  \"subtotal\": 58.97,\n  \"tax\": 4.87,\n  \"total\": 63.84\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 88,
+    "total_tokens": 454,
+    "cost": 0.0000718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000718,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000352
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1075
+  },
+  {
+   "image": "09-noisy.jpg",
+   "content": "{\n  \"vendor\": \"PINE HARDWARE\",\n  \"date\": \"2026-08-29\",\n  \"reference\": \"T-20931\",\n  \"currency\": \"USD\",\n  \"subtotal\": 58.97,\n  \"tax\": 4.87,\n  \"total\": 63.84\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 88,
+    "total_tokens": 454,
+    "cost": 0.0000718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000718,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000352
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1690
+  },
+  {
+   "image": "09-rotated.jpg",
+   "content": "{\n  \"vendor\": \"PINE HARDWARE\",\n  \"date\": \"2026-08-29\",\n  \"reference\": \"T-20931\",\n  \"currency\": \"USD\",\n  \"subtotal\": 58.97,\n  \"tax\": 4.87,\n  \"total\": 63.84\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 88,
+    "total_tokens": 454,
+    "cost": 0.0000718,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000718,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000352
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1324
+  },
+  {
+   "image": "09-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"PINE HARDWARE\",\n  \"date\": \"2026-08-29\",\n  \"reference\": \"T-20931\",\n  \"currency\": \"USD\",\n  \"subtotal\": 58.97,\n  \"tax\": 4.87,\n  \"total\": 63.84\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 87,
+    "total_tokens": 453,
+    "cost": 0.0000714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000714,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 925
+  },
+  {
+   "image": "10-clean.jpg",
+   "content": "{\n  \"vendor\": \"KESTREL BOOKS\",\n  \"date\": \"2026-09-13\",\n  \"reference\": \"7731\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 42.97,\n  \"tax\": null,\n  \"total\": 42.97\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 81,
+    "total_tokens": 447,
+    "cost": 0.000069,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000069,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000324
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1190
+  },
+  {
+   "image": "10-noisy.jpg",
+   "content": "{\n  \"vendor\": \"KESTREL BOOKS\",\n  \"date\": \"2026-09-13\",\n  \"reference\": \"7731\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 42.97,\n  \"tax\": null,\n  \"total\": 42.97\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 81,
+    "total_tokens": 447,
+    "cost": 0.000069,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000069,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000324
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1561
+  },
+  {
+   "image": "10-rotated.jpg",
+   "content": "{\n  \"vendor\": \"KESTREL BOOKS\",\n  \"date\": \"2026-09-13\",\n  \"reference\": \"7731\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 42.97,\n  \"tax\": null,\n  \"total\": 42.97\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 81,
+    "total_tokens": 447,
+    "cost": 0.000069,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000069,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000324
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1474
+  },
+  {
+   "image": "10-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"KESTREL BOOKS\",\n  \"date\": \"2026-09-13\",\n  \"reference\": \"7731\",\n  \"currency\": \"GBP\",\n  \"subtotal\": 42.97,\n  \"tax\": null,\n  \"total\": 42.97\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 81,
+    "total_tokens": 447,
+    "cost": 0.000069,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000069,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000324
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 868
+  },
+  {
+   "image": "11-clean.jpg",
+   "content": "{\n  \"vendor\": \"RIVERSIDE PHARMACY\",\n  \"date\": \"\",\n  \"reference\": \"R-55092\",\n  \"currency\": \"USD\",\n  \"subtotal\": 31.20,\n  \"tax\": 0.00,\n  \"total\": 31.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 77,
+    "total_tokens": 443,
+    "cost": 0.0000674,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000674,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000308
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1233
+  },
+  {
+   "image": "11-noisy.jpg",
+   "content": "{\n  \"vendor\": \"RIVERSIDE PHARMACY\",\n  \"date\": \"\",\n  \"reference\": \"R-55092\",\n  \"currency\": \"USD\",\n  \"subtotal\": 31.20,\n  \"tax\": 0.00,\n  \"total\": 31.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 77,
+    "total_tokens": 443,
+    "cost": 0.0000674,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000674,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000308
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1634
+  },
+  {
+   "image": "11-rotated.jpg",
+   "content": "{\n  \"vendor\": \"RIVERSIDE PHARMACY\",\n  \"date\": \"\",\n  \"reference\": \"R-55092\",\n  \"currency\": \"USD\",\n  \"subtotal\": 31.20,\n  \"tax\": 0.00,\n  \"total\": 31.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 77,
+    "total_tokens": 443,
+    "cost": 0.0000674,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000674,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000308
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1310
+  },
+  {
+   "image": "11-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"RIVERSIDE PHARMACY\",\n  \"date\": \"\",\n  \"reference\": \"R-55092\",\n  \"currency\": \"\",\n  \"subtotal\": 31.20,\n  \"tax\": 0.00,\n  \"total\": 31.20\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 76,
+    "total_tokens": 442,
+    "cost": 0.000067,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000067,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000304
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 876
+  },
+  {
+   "image": "12-clean.jpg",
+   "content": "{\n  \"vendor\": \"LUNA BAKERY\",\n  \"date\": \"2026-10-25\",\n  \"reference\": \"10/25/2026\",\n  \"currency\": \"USD\",\n  \"subtotal\": 18.00,\n  \"tax\": 1.49,\n  \"total\": 19.49\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1179
+  },
+  {
+   "image": "12-noisy.jpg",
+   "content": "{\n  \"vendor\": \"LUNA BAKERY\",\n  \"date\": \"2026-10-25\",\n  \"reference\": \"10/25/2026\",\n  \"currency\": \"USD\",\n  \"subtotal\": 18.00,\n  \"tax\": 1.49,\n  \"total\": 19.49\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1566
+  },
+  {
+   "image": "12-rotated.jpg",
+   "content": "{\n  \"vendor\": \"LUNA BAKERY\",\n  \"date\": \"2026-10-25\",\n  \"reference\": \"10/25/2026\",\n  \"currency\": \"USD\",\n  \"subtotal\": 18.00,\n  \"tax\": 1.49,\n  \"total\": 19.49\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 90,
+    "total_tokens": 456,
+    "cost": 0.0000726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0000726,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.000036
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 1282
+  },
+  {
+   "image": "12-low_resolution.jpg",
+   "content": "{\n  \"vendor\": \"LUNA BAKERY\",\n  \"date\": \"2026-10-25\",\n  \"reference\": \"\",\n  \"currency\": \"USD\",\n  \"subtotal\": 18.00,\n  \"tax\": 1.49,\n  \"total\": 19.49\n}",
+   "usage": {
+    "prompt_tokens": 366,
+    "completion_tokens": 81,
+    "total_tokens": 447,
+    "cost": 0.000069,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.000069,
+     "upstream_inference_prompt_cost": 0.0000366,
+     "upstream_inference_completions_cost": 0.0000324
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "ms": 837
+  }
+ ]
+}

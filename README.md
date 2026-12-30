@@ -8,6 +8,32 @@ The hosted demos share a quota of 100 requests per UTC day and 12 per minute. Th
 
 ![Demo](demo.png)
 
+## Measured accuracy
+
+Twelve synthetic invoices and receipts, each as a clean, noisy, rotated and low-resolution image: 48 images with 308 printed fields and 28 fields deliberately left out. Local OCR uses the app's bundled Tesseract model and parser. The vision column is one run of Gemini 2.5 Flash Lite on December 30, 2026.
+
+| Images | Local: fields right | Local: OCR character errors | Vision: fields right |
+| --- | ---: | ---: | ---: |
+| Clean | 60/77 | 3.9% | 77/77 |
+| Rotated 3 to 6 degrees | 46/77 | 7.8% | 77/77 |
+| Low resolution | 30/77 | 25.6% | 76/77 |
+| Noisy | 1/77 | 66.5% | 77/77 |
+| **All** | **137/308** | | **307/308** |
+
+**The vision model filled in fields the document did not have.** It invented 13 of the 28 missing values: it copied the total into an absent subtotal (8 times) and put the date or the word “INVOICE” into an absent reference (5 times). Local OCR invented none. The prompt says to leave missing fields empty, so review those fields even when everything else looks right.
+
+Local OCR fails in two different ways. On clean images the text is mostly right, but the parser does not recognize dates such as "27 May 2026" or a receipt date without a label. On noisy images the text itself is unusable.
+
+The median image took 215 ms locally and 1.3 s through the API. All 48 vision requests cost $0.0034. These are generated layouts with standard fonts, not photographs of real paper, and the vision request skips the app's own JPEG compression.
+
+```sh
+npm run eval                      # recompute the table from saved outputs, offline
+node evaluation/run.mjs ocr       # repeat local OCR
+node evaluation/run.mjs vision    # new paid run; move evaluation/vision.json away first
+```
+
+[Images](evaluation/images) · [Labels](evaluation/manifest.json) · [Raw OCR](evaluation/ocr.json) · [Raw vision responses](evaluation/vision.json) · [Summary](evaluation/summary.json)
+
 ## Architecture
 
 - **Vite + TypeScript** serves a static single-page app. `base: './'` keeps asset paths compatible with GitHub Pages project paths.

@@ -1,0 +1,770 @@
+[
+ {
+  "image": "01-clean.jpg",
+  "document": 1,
+  "kind": "invoice",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Northline Studio Ltd",
+   "date": "2026-03-14",
+   "reference": "INV-3104",
+   "currency": "USD",
+   "subtotal": 480.0,
+   "tax": 38.4,
+   "total": 518.4
+  },
+  "transcript": "Northline Studio Ltd\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. INV-3104\nInvoice date 2026-03-14\nBill to\nMarlow Trading Company\nDescription Amount\nLogo refresh $300.00\nIcon set $180.00\nSubtotal $480.00\nSales tax $38.40\nTotal due $518.40\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "01-noisy.jpg",
+  "document": 1,
+  "kind": "invoice",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Northline Studio Ltd",
+   "date": "2026-03-14",
+   "reference": "INV-3104",
+   "currency": "USD",
+   "subtotal": 480.0,
+   "tax": 38.4,
+   "total": 518.4
+  },
+  "transcript": "Northline Studio Ltd\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. INV-3104\nInvoice date 2026-03-14\nBill to\nMarlow Trading Company\nDescription Amount\nLogo refresh $300.00\nIcon set $180.00\nSubtotal $480.00\nSales tax $38.40\nTotal due $518.40\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "01-rotated.jpg",
+  "document": 1,
+  "kind": "invoice",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Northline Studio Ltd",
+   "date": "2026-03-14",
+   "reference": "INV-3104",
+   "currency": "USD",
+   "subtotal": 480.0,
+   "tax": 38.4,
+   "total": 518.4
+  },
+  "transcript": "Northline Studio Ltd\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. INV-3104\nInvoice date 2026-03-14\nBill to\nMarlow Trading Company\nDescription Amount\nLogo refresh $300.00\nIcon set $180.00\nSubtotal $480.00\nSales tax $38.40\nTotal due $518.40\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "01-low_resolution.jpg",
+  "document": 1,
+  "kind": "invoice",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Northline Studio Ltd",
+   "date": "2026-03-14",
+   "reference": "INV-3104",
+   "currency": "USD",
+   "subtotal": 480.0,
+   "tax": 38.4,
+   "total": 518.4
+  },
+  "transcript": "Northline Studio Ltd\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. INV-3104\nInvoice date 2026-03-14\nBill to\nMarlow Trading Company\nDescription Amount\nLogo refresh $300.00\nIcon set $180.00\nSubtotal $480.00\nSales tax $38.40\nTotal due $518.40\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "02-clean.jpg",
+  "document": 2,
+  "kind": "invoice",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Harbor Works",
+   "date": "2026-05-27",
+   "reference": "HW/2026/118",
+   "currency": "GBP",
+   "subtotal": 1250.0,
+   "tax": 250.0,
+   "total": 1500.0
+  },
+  "transcript": "Harbor Works\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. HW/2026/118\nInvoice date 27 May 2026\nBill to\nMarlow Trading Company\nDescription Amount\nDock inspection £950.00\nWritten report £300.00\nSubtotal £1,250.00\nVAT £250.00\nTotal due £1,500.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "02-noisy.jpg",
+  "document": 2,
+  "kind": "invoice",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Harbor Works",
+   "date": "2026-05-27",
+   "reference": "HW/2026/118",
+   "currency": "GBP",
+   "subtotal": 1250.0,
+   "tax": 250.0,
+   "total": 1500.0
+  },
+  "transcript": "Harbor Works\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. HW/2026/118\nInvoice date 27 May 2026\nBill to\nMarlow Trading Company\nDescription Amount\nDock inspection £950.00\nWritten report £300.00\nSubtotal £1,250.00\nVAT £250.00\nTotal due £1,500.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "02-rotated.jpg",
+  "document": 2,
+  "kind": "invoice",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Harbor Works",
+   "date": "2026-05-27",
+   "reference": "HW/2026/118",
+   "currency": "GBP",
+   "subtotal": 1250.0,
+   "tax": 250.0,
+   "total": 1500.0
+  },
+  "transcript": "Harbor Works\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. HW/2026/118\nInvoice date 27 May 2026\nBill to\nMarlow Trading Company\nDescription Amount\nDock inspection £950.00\nWritten report £300.00\nSubtotal £1,250.00\nVAT £250.00\nTotal due £1,500.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "02-low_resolution.jpg",
+  "document": 2,
+  "kind": "invoice",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Harbor Works",
+   "date": "2026-05-27",
+   "reference": "HW/2026/118",
+   "currency": "GBP",
+   "subtotal": 1250.0,
+   "tax": 250.0,
+   "total": 1500.0
+  },
+  "transcript": "Harbor Works\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. HW/2026/118\nInvoice date 27 May 2026\nBill to\nMarlow Trading Company\nDescription Amount\nDock inspection £950.00\nWritten report £300.00\nSubtotal £1,250.00\nVAT £250.00\nTotal due £1,500.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "03-clean.jpg",
+  "document": 3,
+  "kind": "invoice",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Juniper House GmbH",
+   "date": "2026-07-19",
+   "reference": "2026-0077",
+   "currency": "EUR",
+   "subtotal": 1840.5,
+   "tax": 349.7,
+   "total": 2190.2
+  },
+  "transcript": "Juniper House GmbH\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. 2026-0077\nInvoice date 19/07/2026\nBill to\nMarlow Trading Company\nDescription Amount\nOak table €1.490,50\nDelivery €350,00\nSubtotal €1.840,50\nVAT €349,70\nTotal due €2.190,20\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "03-noisy.jpg",
+  "document": 3,
+  "kind": "invoice",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Juniper House GmbH",
+   "date": "2026-07-19",
+   "reference": "2026-0077",
+   "currency": "EUR",
+   "subtotal": 1840.5,
+   "tax": 349.7,
+   "total": 2190.2
+  },
+  "transcript": "Juniper House GmbH\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. 2026-0077\nInvoice date 19/07/2026\nBill to\nMarlow Trading Company\nDescription Amount\nOak table €1.490,50\nDelivery €350,00\nSubtotal €1.840,50\nVAT €349,70\nTotal due €2.190,20\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "03-rotated.jpg",
+  "document": 3,
+  "kind": "invoice",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Juniper House GmbH",
+   "date": "2026-07-19",
+   "reference": "2026-0077",
+   "currency": "EUR",
+   "subtotal": 1840.5,
+   "tax": 349.7,
+   "total": 2190.2
+  },
+  "transcript": "Juniper House GmbH\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. 2026-0077\nInvoice date 19/07/2026\nBill to\nMarlow Trading Company\nDescription Amount\nOak table €1.490,50\nDelivery €350,00\nSubtotal €1.840,50\nVAT €349,70\nTotal due €2.190,20\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "03-low_resolution.jpg",
+  "document": 3,
+  "kind": "invoice",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Juniper House GmbH",
+   "date": "2026-07-19",
+   "reference": "2026-0077",
+   "currency": "EUR",
+   "subtotal": 1840.5,
+   "tax": 349.7,
+   "total": 2190.2
+  },
+  "transcript": "Juniper House GmbH\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. 2026-0077\nInvoice date 19/07/2026\nBill to\nMarlow Trading Company\nDescription Amount\nOak table €1.490,50\nDelivery €350,00\nSubtotal €1.840,50\nVAT €349,70\nTotal due €2.190,20\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "04-clean.jpg",
+  "document": 4,
+  "kind": "invoice",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Cedar & Finch",
+   "date": "2025-11-30",
+   "reference": "CF-90812",
+   "currency": "USD",
+   "subtotal": 96.25,
+   "tax": 7.94,
+   "total": 104.19
+  },
+  "transcript": "Cedar & Finch\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. CF-90812\nInvoice date November 30, 2025\nBill to\nMarlow Trading Company\nDescription Amount\nLetterpress cards $72.25\nEnvelopes $24.00\nSubtotal $96.25\nSales tax $7.94\nTotal due $104.19\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "04-noisy.jpg",
+  "document": 4,
+  "kind": "invoice",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Cedar & Finch",
+   "date": "2025-11-30",
+   "reference": "CF-90812",
+   "currency": "USD",
+   "subtotal": 96.25,
+   "tax": 7.94,
+   "total": 104.19
+  },
+  "transcript": "Cedar & Finch\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. CF-90812\nInvoice date November 30, 2025\nBill to\nMarlow Trading Company\nDescription Amount\nLetterpress cards $72.25\nEnvelopes $24.00\nSubtotal $96.25\nSales tax $7.94\nTotal due $104.19\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "04-rotated.jpg",
+  "document": 4,
+  "kind": "invoice",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Cedar & Finch",
+   "date": "2025-11-30",
+   "reference": "CF-90812",
+   "currency": "USD",
+   "subtotal": 96.25,
+   "tax": 7.94,
+   "total": 104.19
+  },
+  "transcript": "Cedar & Finch\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. CF-90812\nInvoice date November 30, 2025\nBill to\nMarlow Trading Company\nDescription Amount\nLetterpress cards $72.25\nEnvelopes $24.00\nSubtotal $96.25\nSales tax $7.94\nTotal due $104.19\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "04-low_resolution.jpg",
+  "document": 4,
+  "kind": "invoice",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Cedar & Finch",
+   "date": "2025-11-30",
+   "reference": "CF-90812",
+   "currency": "USD",
+   "subtotal": 96.25,
+   "tax": 7.94,
+   "total": 104.19
+  },
+  "transcript": "Cedar & Finch\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. CF-90812\nInvoice date November 30, 2025\nBill to\nMarlow Trading Company\nDescription Amount\nLetterpress cards $72.25\nEnvelopes $24.00\nSubtotal $96.25\nSales tax $7.94\nTotal due $104.19\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "05-clean.jpg",
+  "document": 5,
+  "kind": "invoice",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Atlas Print Co.",
+   "date": "2026-01-22",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 310.0,
+   "tax": 24.8,
+   "total": 334.8
+  },
+  "transcript": "Atlas Print Co.\n14 Example Quay, Sampletown\nINVOICE\nInvoice date 2026-01-22\nBill to\nMarlow Trading Company\nDescription Amount\nPoster run $310.00\nSubtotal $310.00\nSales tax $24.80\nTotal due $334.80\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "05-noisy.jpg",
+  "document": 5,
+  "kind": "invoice",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Atlas Print Co.",
+   "date": "2026-01-22",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 310.0,
+   "tax": 24.8,
+   "total": 334.8
+  },
+  "transcript": "Atlas Print Co.\n14 Example Quay, Sampletown\nINVOICE\nInvoice date 2026-01-22\nBill to\nMarlow Trading Company\nDescription Amount\nPoster run $310.00\nSubtotal $310.00\nSales tax $24.80\nTotal due $334.80\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "05-rotated.jpg",
+  "document": 5,
+  "kind": "invoice",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Atlas Print Co.",
+   "date": "2026-01-22",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 310.0,
+   "tax": 24.8,
+   "total": 334.8
+  },
+  "transcript": "Atlas Print Co.\n14 Example Quay, Sampletown\nINVOICE\nInvoice date 2026-01-22\nBill to\nMarlow Trading Company\nDescription Amount\nPoster run $310.00\nSubtotal $310.00\nSales tax $24.80\nTotal due $334.80\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "05-low_resolution.jpg",
+  "document": 5,
+  "kind": "invoice",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Atlas Print Co.",
+   "date": "2026-01-22",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 310.0,
+   "tax": 24.8,
+   "total": 334.8
+  },
+  "transcript": "Atlas Print Co.\n14 Example Quay, Sampletown\nINVOICE\nInvoice date 2026-01-22\nBill to\nMarlow Trading Company\nDescription Amount\nPoster run $310.00\nSubtotal $310.00\nSales tax $24.80\nTotal due $334.80\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "06-clean.jpg",
+  "document": 6,
+  "kind": "invoice",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Bellweather Design",
+   "date": "2026-02-16",
+   "reference": "BD-441",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 640.0
+  },
+  "transcript": "Bellweather Design\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. BD-441\nInvoice date 16/02/2026\nBill to\nMarlow Trading Company\nDescription Amount\nConsulting day £640.00\nTotal due £640.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "06-noisy.jpg",
+  "document": 6,
+  "kind": "invoice",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Bellweather Design",
+   "date": "2026-02-16",
+   "reference": "BD-441",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 640.0
+  },
+  "transcript": "Bellweather Design\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. BD-441\nInvoice date 16/02/2026\nBill to\nMarlow Trading Company\nDescription Amount\nConsulting day £640.00\nTotal due £640.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "06-rotated.jpg",
+  "document": 6,
+  "kind": "invoice",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Bellweather Design",
+   "date": "2026-02-16",
+   "reference": "BD-441",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 640.0
+  },
+  "transcript": "Bellweather Design\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. BD-441\nInvoice date 16/02/2026\nBill to\nMarlow Trading Company\nDescription Amount\nConsulting day £640.00\nTotal due £640.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "06-low_resolution.jpg",
+  "document": 6,
+  "kind": "invoice",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Bellweather Design",
+   "date": "2026-02-16",
+   "reference": "BD-441",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 640.0
+  },
+  "transcript": "Bellweather Design\n14 Example Quay, Sampletown\nINVOICE\nInvoice no. BD-441\nInvoice date 16/02/2026\nBill to\nMarlow Trading Company\nDescription Amount\nConsulting day £640.00\nTotal due £640.00\nPayment within 30 days. Thank you."
+ },
+ {
+  "image": "07-clean.jpg",
+  "document": 7,
+  "kind": "receipt",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Corner Street Coffee",
+   "date": "2026-04-18",
+   "reference": "004518",
+   "currency": "USD",
+   "subtotal": 13.5,
+   "tax": 1.18,
+   "total": 14.68
+  },
+  "transcript": "CORNER STREET COFFEE\n22 Sample Road\nReceipt #004518\n04/18/2026 10:42\n----------------------------------\nFlat white $4.75\nBagel $5.25\nJuice $3.50\n----------------------------------\nSUBTOTAL $13.50\nTAX $1.18\nTOTAL $14.68\nCARD $14.68\nTHANK YOU"
+ },
+ {
+  "image": "07-noisy.jpg",
+  "document": 7,
+  "kind": "receipt",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Corner Street Coffee",
+   "date": "2026-04-18",
+   "reference": "004518",
+   "currency": "USD",
+   "subtotal": 13.5,
+   "tax": 1.18,
+   "total": 14.68
+  },
+  "transcript": "CORNER STREET COFFEE\n22 Sample Road\nReceipt #004518\n04/18/2026 10:42\n----------------------------------\nFlat white $4.75\nBagel $5.25\nJuice $3.50\n----------------------------------\nSUBTOTAL $13.50\nTAX $1.18\nTOTAL $14.68\nCARD $14.68\nTHANK YOU"
+ },
+ {
+  "image": "07-rotated.jpg",
+  "document": 7,
+  "kind": "receipt",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Corner Street Coffee",
+   "date": "2026-04-18",
+   "reference": "004518",
+   "currency": "USD",
+   "subtotal": 13.5,
+   "tax": 1.18,
+   "total": 14.68
+  },
+  "transcript": "CORNER STREET COFFEE\n22 Sample Road\nReceipt #004518\n04/18/2026 10:42\n----------------------------------\nFlat white $4.75\nBagel $5.25\nJuice $3.50\n----------------------------------\nSUBTOTAL $13.50\nTAX $1.18\nTOTAL $14.68\nCARD $14.68\nTHANK YOU"
+ },
+ {
+  "image": "07-low_resolution.jpg",
+  "document": 7,
+  "kind": "receipt",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Corner Street Coffee",
+   "date": "2026-04-18",
+   "reference": "004518",
+   "currency": "USD",
+   "subtotal": 13.5,
+   "tax": 1.18,
+   "total": 14.68
+  },
+  "transcript": "CORNER STREET COFFEE\n22 Sample Road\nReceipt #004518\n04/18/2026 10:42\n----------------------------------\nFlat white $4.75\nBagel $5.25\nJuice $3.50\n----------------------------------\nSUBTOTAL $13.50\nTAX $1.18\nTOTAL $14.68\nCARD $14.68\nTHANK YOU"
+ },
+ {
+  "image": "08-clean.jpg",
+  "document": 8,
+  "kind": "receipt",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Mercado Azul",
+   "date": "2026-06-21",
+   "reference": "88120",
+   "currency": "EUR",
+   "subtotal": 27.4,
+   "tax": 5.75,
+   "total": 33.15
+  },
+  "transcript": "MERCADO AZUL\n22 Sample Road\nReceipt #88120\n21/06/2026 10:42\n----------------------------------\nOlives €6.90\nCheese €12.50\nBread €8.00\n----------------------------------\nSUBTOTAL €27.40\nTAX €5.75\nTOTAL €33.15\nCARD €33.15\nTHANK YOU"
+ },
+ {
+  "image": "08-noisy.jpg",
+  "document": 8,
+  "kind": "receipt",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Mercado Azul",
+   "date": "2026-06-21",
+   "reference": "88120",
+   "currency": "EUR",
+   "subtotal": 27.4,
+   "tax": 5.75,
+   "total": 33.15
+  },
+  "transcript": "MERCADO AZUL\n22 Sample Road\nReceipt #88120\n21/06/2026 10:42\n----------------------------------\nOlives €6.90\nCheese €12.50\nBread €8.00\n----------------------------------\nSUBTOTAL €27.40\nTAX €5.75\nTOTAL €33.15\nCARD €33.15\nTHANK YOU"
+ },
+ {
+  "image": "08-rotated.jpg",
+  "document": 8,
+  "kind": "receipt",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Mercado Azul",
+   "date": "2026-06-21",
+   "reference": "88120",
+   "currency": "EUR",
+   "subtotal": 27.4,
+   "tax": 5.75,
+   "total": 33.15
+  },
+  "transcript": "MERCADO AZUL\n22 Sample Road\nReceipt #88120\n21/06/2026 10:42\n----------------------------------\nOlives €6.90\nCheese €12.50\nBread €8.00\n----------------------------------\nSUBTOTAL €27.40\nTAX €5.75\nTOTAL €33.15\nCARD €33.15\nTHANK YOU"
+ },
+ {
+  "image": "08-low_resolution.jpg",
+  "document": 8,
+  "kind": "receipt",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Mercado Azul",
+   "date": "2026-06-21",
+   "reference": "88120",
+   "currency": "EUR",
+   "subtotal": 27.4,
+   "tax": 5.75,
+   "total": 33.15
+  },
+  "transcript": "MERCADO AZUL\n22 Sample Road\nReceipt #88120\n21/06/2026 10:42\n----------------------------------\nOlives €6.90\nCheese €12.50\nBread €8.00\n----------------------------------\nSUBTOTAL €27.40\nTAX €5.75\nTOTAL €33.15\nCARD €33.15\nTHANK YOU"
+ },
+ {
+  "image": "09-clean.jpg",
+  "document": 9,
+  "kind": "receipt",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Pine Hardware",
+   "date": "2026-08-29",
+   "reference": "T-20931",
+   "currency": "USD",
+   "subtotal": 58.97,
+   "tax": 4.87,
+   "total": 63.84
+  },
+  "transcript": "PINE HARDWARE\n22 Sample Road\nReceipt #T-20931\n2026-08-29 10:42\n----------------------------------\nHammer $21.99\nScrews $8.49\nPaint $28.49\n----------------------------------\nSUBTOTAL $58.97\nTAX $4.87\nTOTAL $63.84\nCARD $63.84\nTHANK YOU"
+ },
+ {
+  "image": "09-noisy.jpg",
+  "document": 9,
+  "kind": "receipt",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Pine Hardware",
+   "date": "2026-08-29",
+   "reference": "T-20931",
+   "currency": "USD",
+   "subtotal": 58.97,
+   "tax": 4.87,
+   "total": 63.84
+  },
+  "transcript": "PINE HARDWARE\n22 Sample Road\nReceipt #T-20931\n2026-08-29 10:42\n----------------------------------\nHammer $21.99\nScrews $8.49\nPaint $28.49\n----------------------------------\nSUBTOTAL $58.97\nTAX $4.87\nTOTAL $63.84\nCARD $63.84\nTHANK YOU"
+ },
+ {
+  "image": "09-rotated.jpg",
+  "document": 9,
+  "kind": "receipt",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Pine Hardware",
+   "date": "2026-08-29",
+   "reference": "T-20931",
+   "currency": "USD",
+   "subtotal": 58.97,
+   "tax": 4.87,
+   "total": 63.84
+  },
+  "transcript": "PINE HARDWARE\n22 Sample Road\nReceipt #T-20931\n2026-08-29 10:42\n----------------------------------\nHammer $21.99\nScrews $8.49\nPaint $28.49\n----------------------------------\nSUBTOTAL $58.97\nTAX $4.87\nTOTAL $63.84\nCARD $63.84\nTHANK YOU"
+ },
+ {
+  "image": "09-low_resolution.jpg",
+  "document": 9,
+  "kind": "receipt",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Pine Hardware",
+   "date": "2026-08-29",
+   "reference": "T-20931",
+   "currency": "USD",
+   "subtotal": 58.97,
+   "tax": 4.87,
+   "total": 63.84
+  },
+  "transcript": "PINE HARDWARE\n22 Sample Road\nReceipt #T-20931\n2026-08-29 10:42\n----------------------------------\nHammer $21.99\nScrews $8.49\nPaint $28.49\n----------------------------------\nSUBTOTAL $58.97\nTAX $4.87\nTOTAL $63.84\nCARD $63.84\nTHANK YOU"
+ },
+ {
+  "image": "10-clean.jpg",
+  "document": 10,
+  "kind": "receipt",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Kestrel Books",
+   "date": "2026-09-13",
+   "reference": "7731",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 42.97
+  },
+  "transcript": "KESTREL BOOKS\n22 Sample Road\nReceipt #7731\n13 Sep 2026 10:42\n----------------------------------\nAtlas £24.99\nNotebook £8.99\nPens £8.99\n----------------------------------\nTOTAL £42.97\nCARD £42.97\nTHANK YOU"
+ },
+ {
+  "image": "10-noisy.jpg",
+  "document": 10,
+  "kind": "receipt",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Kestrel Books",
+   "date": "2026-09-13",
+   "reference": "7731",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 42.97
+  },
+  "transcript": "KESTREL BOOKS\n22 Sample Road\nReceipt #7731\n13 Sep 2026 10:42\n----------------------------------\nAtlas £24.99\nNotebook £8.99\nPens £8.99\n----------------------------------\nTOTAL £42.97\nCARD £42.97\nTHANK YOU"
+ },
+ {
+  "image": "10-rotated.jpg",
+  "document": 10,
+  "kind": "receipt",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Kestrel Books",
+   "date": "2026-09-13",
+   "reference": "7731",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 42.97
+  },
+  "transcript": "KESTREL BOOKS\n22 Sample Road\nReceipt #7731\n13 Sep 2026 10:42\n----------------------------------\nAtlas £24.99\nNotebook £8.99\nPens £8.99\n----------------------------------\nTOTAL £42.97\nCARD £42.97\nTHANK YOU"
+ },
+ {
+  "image": "10-low_resolution.jpg",
+  "document": 10,
+  "kind": "receipt",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Kestrel Books",
+   "date": "2026-09-13",
+   "reference": "7731",
+   "currency": "GBP",
+   "subtotal": null,
+   "tax": null,
+   "total": 42.97
+  },
+  "transcript": "KESTREL BOOKS\n22 Sample Road\nReceipt #7731\n13 Sep 2026 10:42\n----------------------------------\nAtlas £24.99\nNotebook £8.99\nPens £8.99\n----------------------------------\nTOTAL £42.97\nCARD £42.97\nTHANK YOU"
+ },
+ {
+  "image": "11-clean.jpg",
+  "document": 11,
+  "kind": "receipt",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Riverside Pharmacy",
+   "date": "",
+   "reference": "R-55092",
+   "currency": "USD",
+   "subtotal": 31.2,
+   "tax": 0.0,
+   "total": 31.2
+  },
+  "transcript": "RIVERSIDE PHARMACY\n22 Sample Road\nReceipt #R-55092\n----------------------------------\nBandages $11.20\nVitamins $20.00\n----------------------------------\nSUBTOTAL $31.20\nTAX $0.00\nTOTAL $31.20\nCARD $31.20\nTHANK YOU"
+ },
+ {
+  "image": "11-noisy.jpg",
+  "document": 11,
+  "kind": "receipt",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Riverside Pharmacy",
+   "date": "",
+   "reference": "R-55092",
+   "currency": "USD",
+   "subtotal": 31.2,
+   "tax": 0.0,
+   "total": 31.2
+  },
+  "transcript": "RIVERSIDE PHARMACY\n22 Sample Road\nReceipt #R-55092\n----------------------------------\nBandages $11.20\nVitamins $20.00\n----------------------------------\nSUBTOTAL $31.20\nTAX $0.00\nTOTAL $31.20\nCARD $31.20\nTHANK YOU"
+ },
+ {
+  "image": "11-rotated.jpg",
+  "document": 11,
+  "kind": "receipt",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Riverside Pharmacy",
+   "date": "",
+   "reference": "R-55092",
+   "currency": "USD",
+   "subtotal": 31.2,
+   "tax": 0.0,
+   "total": 31.2
+  },
+  "transcript": "RIVERSIDE PHARMACY\n22 Sample Road\nReceipt #R-55092\n----------------------------------\nBandages $11.20\nVitamins $20.00\n----------------------------------\nSUBTOTAL $31.20\nTAX $0.00\nTOTAL $31.20\nCARD $31.20\nTHANK YOU"
+ },
+ {
+  "image": "11-low_resolution.jpg",
+  "document": 11,
+  "kind": "receipt",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Riverside Pharmacy",
+   "date": "",
+   "reference": "R-55092",
+   "currency": "USD",
+   "subtotal": 31.2,
+   "tax": 0.0,
+   "total": 31.2
+  },
+  "transcript": "RIVERSIDE PHARMACY\n22 Sample Road\nReceipt #R-55092\n----------------------------------\nBandages $11.20\nVitamins $20.00\n----------------------------------\nSUBTOTAL $31.20\nTAX $0.00\nTOTAL $31.20\nCARD $31.20\nTHANK YOU"
+ },
+ {
+  "image": "12-clean.jpg",
+  "document": 12,
+  "kind": "receipt",
+  "condition": "clean",
+  "fields": {
+   "vendor": "Luna Bakery",
+   "date": "2026-10-25",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 18.0,
+   "tax": 1.49,
+   "total": 19.49
+  },
+  "transcript": "LUNA BAKERY\n22 Sample Road\n10/25/2026 10:42\n----------------------------------\nSourdough $9.00\nCroissant x3 $9.00\n----------------------------------\nSUBTOTAL $18.00\nTAX $1.49\nTOTAL $19.49\nCARD $19.49\nTHANK YOU"
+ },
+ {
+  "image": "12-noisy.jpg",
+  "document": 12,
+  "kind": "receipt",
+  "condition": "noisy",
+  "fields": {
+   "vendor": "Luna Bakery",
+   "date": "2026-10-25",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 18.0,
+   "tax": 1.49,
+   "total": 19.49
+  },
+  "transcript": "LUNA BAKERY\n22 Sample Road\n10/25/2026 10:42\n----------------------------------\nSourdough $9.00\nCroissant x3 $9.00\n----------------------------------\nSUBTOTAL $18.00\nTAX $1.49\nTOTAL $19.49\nCARD $19.49\nTHANK YOU"
+ },
+ {
+  "image": "12-rotated.jpg",
+  "document": 12,
+  "kind": "receipt",
+  "condition": "rotated",
+  "fields": {
+   "vendor": "Luna Bakery",
+   "date": "2026-10-25",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 18.0,
+   "tax": 1.49,
+   "total": 19.49
+  },
+  "transcript": "LUNA BAKERY\n22 Sample Road\n10/25/2026 10:42\n----------------------------------\nSourdough $9.00\nCroissant x3 $9.00\n----------------------------------\nSUBTOTAL $18.00\nTAX $1.49\nTOTAL $19.49\nCARD $19.49\nTHANK YOU"
+ },
+ {
+  "image": "12-low_resolution.jpg",
+  "document": 12,
+  "kind": "receipt",
+  "condition": "low_resolution",
+  "fields": {
+   "vendor": "Luna Bakery",
+   "date": "2026-10-25",
+   "reference": "",
+   "currency": "USD",
+   "subtotal": 18.0,
+   "tax": 1.49,
+   "total": 19.49
+  },
+  "transcript": "LUNA BAKERY\n22 Sample Road\n10/25/2026 10:42\n----------------------------------\nSourdough $9.00\nCroissant x3 $9.00\n----------------------------------\nSUBTOTAL $18.00\nTAX $1.49\nTOTAL $19.49\nCARD $19.49\nTHANK YOU"
+ }
+]

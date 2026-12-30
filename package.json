@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "test": "vitest run",
+    "eval": "node evaluation/run.mjs",
     "postinstall": "node scripts/copy-ocr-assets.mjs"
   },
   "dependencies": {

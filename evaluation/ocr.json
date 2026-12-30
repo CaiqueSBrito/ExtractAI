@@ -1,0 +1,246 @@
+{
+ "engine": "tesseract.js with the bundled English model",
+ "started_at": "2026-12-30T19:27:29.875Z",
+ "rows": [
+  {
+   "image": "01-clean.jpg",
+   "text": "Northline Studio Ltd INVOICE\n\n14 Example Quay, Sampletown\n\nInvoice no. INV-3104\n\nInvoice date 2026-03-14\n\nBill to\n\nMarlow Trading Company\n\nDescription Amount\n\nLogo refresh $300.00\n\nIcon set $180.00\nSubtotal $480.00\nSales tax $38.40\nTotal due $518.40\n\nPayment within 30 days. Thank you.\n",
+   "ms": 331
+  },
+  {
+   "image": "01-noisy.jpg",
+   "text": "Northline Studiottd ~~ INVOICE\n14 Eamhe Quay, Sumpletowi 7 Le he\n“7 Invoice date 0 2026-03-04 nn ttn Ln\n~ Marlow Trading Company \"= /. Chandu Ble Le Ee\nSo iogorewesh TL en e000\nLoko iE ea ne Ee Bi sien\nfe re re\nOER eR otal due 8818.40\n. Payment within 30 days. Thankyou : a i a i - oo Co or :\n",
+   "ms": 926
+  },
+  {
+   "image": "01-rotated.jpg",
+   "text": "Northline Studio Ltd INVOICE\n14 Example Quay, Sampletown\nInvoice no, INV-3104\nInvoice date 2026-03-14\nBill to\nMarlow Trading Company\nDescription Amount\nLogo refresh $300.00\nIcon set $180.00\nSubtotal $480.00\nSales tax $38.40\nTotal due $518.40\nPayment within 30 days. Thank you.\n",
+   "ms": 302
+  },
+  {
+   "image": "01-low_resolution.jpg",
+   "text": "Northline Studio Ltd INVOICE\n\n14 Example Quay. sampitomn\n\nIvica no. INV-3104\n\nInvoice date 20260314\n\nMarion Trading Company\n\nLogoretresn 30000\n\nfeon set 1000\nSubtotal 48000\nSes tax ssad0\nTotal due $518.40\n\nPayment win 30 days Thank you\n",
+   "ms": 172
+  },
+  {
+   "image": "02-clean.jpg",
+   "text": "Harbor Works INVOICE\n\n14 Example Quay, Sampletown\n\nInvoice no. HW/2026/118\n\nInvoice date 27 May 2026\n\nBill to\n\nMarlow Trading Company\n\nDescription Amount\n\nDock inspection £950.00\n\nWritten report £300.00\nSubtotal £1,250.00\nVAT £250.00\nTotal due £1,500.00\n\nPayment within 30 days. Thank you.\n",
+   "ms": 330
+  },
+  {
+   "image": "02-noisy.jpg",
+   "text": "ci HarborWorks i Le oD EINVOICE\nCC ivolcsmol HIROSE en ed\n© Invoicedate ~~ 27May2026 Cle ee DB\not Billto a 5 = i Sn 3 Sh i Las [ - : on 3\n~- Marlow Trading Company.\" aa soles Bh aa\nDockinspecton \"7 1 en ese\nWiser el SET © paea0\nSENEE l P NS Toa eta\nSES ee ee Total due EL 500000\n1 Payment within 30 days. Thankyou. © te aie Se\n",
+   "ms": 929
+  },
+  {
+   "image": "02-rotated.jpg",
+   "text": "Harbor Works INVOICE\n14 Example Quay, Sampletown\nInvoice no. HW/2026/118\nInvoice date 27 May 2026\nBill to\nMarlow Trading Company\nDescription Amount\nDock inspection £950.00\nWritten report £300.00\nSubtotal £1,250.00\nVAT £250.00\nTotal due £1,500.00\nPayment within 30 days. Thank you.\n",
+   "ms": 297
+  },
+  {
+   "image": "02-low_resolution.jpg",
+   "text": "Harbor Works INVOICE\n\n14 Example Quay. sampitomn\n\nIvica no. HW2028118\n\nInvoice date 27 May 2026.\n\nMarion Trading Company\n\n‘Dock nspecton £95000\n\nWrite report £30000\n‘Subiotal £12500\nvar £25000\nTotaldue  £1500.00\n\nPayment win 30 days Thank you\n",
+   "ms": 172
+  },
+  {
+   "image": "03-clean.jpg",
+   "text": "Juniper House GmbH INVOICE\n\n14 Example Quay, Sampletown\n\nInvoice no. 2026-0077\n\nInvoice date 19/07/2026\n\nBill to\n\nMarlow Trading Company\n\nDescription Amount\n\nOak table €1.490,50\n\nDelivery €350,00\nSubtotal €1.840,50\nVAT €349,70\nTotal due €2.190,20\n\nPayment within 30 days. Thank you.\n",
+   "ms": 305
+  },
+  {
+   "image": "03-noisy.jpg",
+   "text": "~JuniperHouseGmbH ~~ INVOICE\n*impicana, Cametnmy CU see\n~ invoice date 1907/2026 Co onl Ea\ni Bilip o ‘ a Sh We : al fel oe\nSi Oubil U eaeg\nLDA Re Be Tee\nSm Sl sl Ce BRU Deel 1aa80\nSo eRe ee\nSede ae bee Ce rol due 621800207\ni Payment Witin 30 days. Thank oii - of ol i a Ln\n",
+   "ms": 961
+  },
+  {
+   "image": "03-rotated.jpg",
+   "text": "Juniper House GmbH INVOICE\n14 Example Quay, Sampletown\nInvoice no. 2026-0077\nInvoice date 19/07/2026\nBill to\nMarlow Trading Company\nDescription Amount\nOak table £€1.490,50\nDelivery €350,00\nSubtotal £1.840,50\nVAT €349,70\nTotal due €2.190,20\nPayment within 30 days. Thank you.\n",
+   "ms": 307
+  },
+  {
+   "image": "03-low_resolution.jpg",
+   "text": "Juniper House GmbH INVOICE\n\nss ——,\n\nocr. 220077\n\nInca due 19872026\n\naon Tsdng Company\n\nouta cLamso\n\nDole exon\nSwou Errs\nwr pe\nTole €219020\n\n[——\n",
+   "ms": 193
+  },
+  {
+   "image": "04-clean.jpg",
+   "text": "Cedar & Finch INVOICE\n\n14 Example Quay, Sampletown\n\nInvoice no. CF-90812\n\nInvoice date November 30, 2025\n\nBill to\n\nMarlow Trading Company\n\nDescription Amount\n\nLetterpress cards $72.25\n\nEnvelopes $24.00\nSubtotal $96.25\nSales tax $7.94\nTotal due $104.19\n\nPayment within 30 days. Thank you.\n",
+   "ms": 315
+  },
+  {
+   "image": "04-noisy.jpg",
+   "text": "coo Cedar & Finch. ot te Ded INVOICE\nlocate: CRR0BIZ oe Te Ee\n\n\"Invoice date 7. Novernber30,2025° 1 in Lai ok\n\n5 Uenerpress cats Un nn gag\n\n~..+ Envelopes eh en Ln En ha\n\nCle es nT Cota due 0 $2040.\nPayment ihn 30 days. Thank you. ie Be a o a i\n",
+   "ms": 747
+  },
+  {
+   "image": "04-rotated.jpg",
+   "text": "Cedar & Finch INVOICE\n14 Example Quay, sampletown\nInvoice No- CF-90812\nInvoice date November 30, 2025\ngill to\nMarlow Trading Company\nDescription Amount\nLetterpress cards $72.25\nEnvelopes $24.00\nSubtotal $96.25\nSales tax $7.94\nTotal due $104.19\npayment within 30 days: Thank you-\n",
+   "ms": 311
+  },
+  {
+   "image": "04-low_resolution.jpg",
+   "text": "Cedar & Finch INVOICE\n\n14 Example Quay. sampiioan\n\nIvica no. CF90812\n\nInvoico date November 30,2025\n\nMarion Trading Company\n\nLetterpress caras $225\n\nEnvelopes $2000\nSubtotal $9625\nSoles tax $194\nTotal due $104.19\n\nPayment win 30 days Thank you\n",
+   "ms": 175
+  },
+  {
+   "image": "05-clean.jpg",
+   "text": "Atlas Print Co. INVOICE\n\n14 Example Quay, Sampletown\n\nInvoice date 2026-01-22\n\nBill to\n\nMarlow Trading Company\n\nDescription Amount\n\nPoster run $310.00\nSubtotal $310.00\nSales tax $24.80\nTotal due $334.80\n\nPayment within 30 days. Thank you.\n",
+   "ms": 282
+  },
+  {
+   "image": "05-noisy.jpg",
+   "text": "Lo AHaSPHNL CO.» ts i INVOICE\nCicadas 0280122 Tate\n: CBN th fl EL Ra Teh ay\n“ic Mariow Trading Company’. «= ie CO A TEE Si\now Descaption” Ee ih Aout oe\nLT posterun i : = a SU $310.00 i=\ni Cm Ean Li Subtotal al $310.00 vs\nCheese ee De otaldue. TT 1$334.800\n17 payment iin 30 days. Thankyou’ ri ber lend\n",
+   "ms": 894
+  },
+  {
+   "image": "05-rotated.jpg",
+   "text": "Atlas Print Co. INVOICE\n14 Example Quay, Sampletown\nInvoice date 2026-01-22\nBill to\nMarlow Trading Company\nDescription Amount\nPoster run $310.00\nSubtotal $310.00\nSales tax $24.80\nTotal due $334.80\nPayment within 30 days. Thank you.\n",
+   "ms": 252
+  },
+  {
+   "image": "05-low_resolution.jpg",
+   "text": "Atlas Print Co. INVOICE\n\n14 Example Quay. Sampitomn\n\nInvoico date 20260122\n\nMarion Trading Company\n\noescrpson Aman\n\nPoster un s31000\nSubtotal sa1000\nsales tax s2u80\nTotal due $334.80\n\nPayment win 30 days Thank you\n",
+   "ms": 148
+  },
+  {
+   "image": "06-clean.jpg",
+   "text": "Bellweather Design INVOICE\n\n14 Example Quay, Sampletown\n\nInvoice no. BD-441\n\nInvoice date 16/02/2026\n\nBill to\n\nMarlow Trading Company\n\nDescription Amount\n\nConsulting day £640.00\nTotal due £640.00\n\nPayment within 30 days. Thank you.\n",
+   "ms": 256
+  },
+  {
+   "image": "06-noisy.jpg",
+   "text": "~~ Bellweather Design ~~ Le INVOICE - of\noh invoice no.  BD-441 SE ro en - c i : i .\nTE iivolce date 1B02I2026- ih\ni Bits \" oy Lr : ae i a i Li :\n“Marlow Trading Comparly. © ~~ oe eed Ge\nsacs E . : Si 2 i . - on i : i Amount, 2\n- - Consulting day Sd or ye ar a . . © £640.00 :\ne © Payment within 30 days. Tha yo i an Li a ; Fay 2 -\n",
+   "ms": 676
+  },
+  {
+   "image": "06-rotated.jpg",
+   "text": "Bellweather Design INVOICE\n14 Example Quay, Sampletown\nInvoice no. BD-441\nInvoice date 16/02/2026\nBill to\nMarlow Trading Company\nDescription Amount\nConsulting day £640.00\nTotal due £640.00\nPayment within 30 days. Thank you.\n",
+   "ms": 249
+  },
+  {
+   "image": "06-low_resolution.jpg",
+   "text": "Bellweather Design INVOICE\n\nr—,\n\n[A\n\nInca due 160272026\n\naon Tsdng Company\n\nConsutng day Pry\nTotal due £640.00\n\n[——\n",
+   "ms": 141
+  },
+  {
+   "image": "07-clean.jpg",
+   "text": "CORNER STREET COFFEE\n22 Sample Road\n\nReceipt #004518\n\n04/18/2026 10:42\n\nFlat white $4.75\nBagel $5.25\nJuice $3.50\nSUBTOTAL $13.50\nTAX $1.18\nTOTAL $14.68\nCARD $14.68\n\nTHANK YOU\n",
+   "ms": 215
+  },
+  {
+   "image": "07-noisy.jpg",
+   "text": "© CORNER STREET COFFEE ~~\nLda nth Sample Roads it\n. Receipt “004518 ‘ re + oe\n08/18/2006 10:42 7\nCoRatwhites. i igsigs\nBagel \".-. co $5428\ndulce oo sale\nSUBTOTAL) sh tn $13.50 .\nCTRK ee SE STAR\nTOTAL: 1814.68\n\nCoM lr eee\nCAT aE\n",
+   "ms": 685
+  },
+  {
+   "image": "07-rotated.jpg",
+   "text": "CORNER STREET Coffer\n22 Sample Road\nReceipt #004518\n04/18/2026 10:4)\nFlat white 7\nSa $5.25\nJuice $3.50\nles $13.50\nLn $1.18\nTom $14.68\nwe $14.68\nTHANK You\n",
+   "ms": 192
+  },
+  {
+   "image": "07-low_resolution.jpg",
+   "text": "CORNER STREET COFFEE\n22 sample Road\n\nReceipt #004518\n\n04/18/2026 10:42\n\nFlat white 54.75\nBagel $5.25\nJuice $3.50\nSUBTOTAL $13.50\n™ s1.18\nTora 14.68\ncaro $14.68\n\nTHANK YoU\n",
+   "ms": 125
+  },
+  {
+   "image": "08-clean.jpg",
+   "text": "MERCADO AZUL\n\n22 Sample Road\nReceipt #88120\n21/06/2026 10:42\nOlives €6.90\nCheese €12.50\nBread €8.00\nSUBTOTAL €27.40\nTAX £5.75\nTOTAL €33.15\nCARD €33.15\n\nTHANK YOU\n",
+   "ms": 211
+  },
+  {
+   "image": "08-noisy.jpg",
+   "text": "MERCADO ZBL ee\nGg he 02 Sample Road:\n\"Receipt #agize on then\n© 21/0672026. 10:42 i iih an To\nCOives Tinh ele\n“iiCheese i liiiiiiiiiil€12050\nSiBread osu Ln 00006800\nCSIBTOTAL Ceara\nfue ey\nToTAL © 63315\nCE THA YO\n",
+   "ms": 727
+  },
+  {
+   "image": "08-rotated.jpg",
+   "text": "MERCADO AZUL\n22 Sample Road\nReceipt #88120\n21/06/2026 10:42\nOlives €6-%9\nCheese €12.50\nBread £8.00\nSUBTOTAL €27.40\ni €5.75\nTOTAL €33.15\nCARD €33.15\nTHANK YOU\n",
+   "ms": 193
+  },
+  {
+   "image": "08-low_resolution.jpg",
+   "text": "MERCADO AZUL\n\n22 sample Road\nReceipt #88120\n21/06/2026 10:42\nOlives €6.90\nCheese €12.50\nBread €8.00\nSUBTOTAL €27.40\n™ €.75\nTora €33.15\nca 33.15\n\nTHANK YoU\n",
+   "ms": 108
+  },
+  {
+   "image": "09-clean.jpg",
+   "text": "PINE HARDWARE\n\n22 Sample Road\nReceipt #T-20931\n2026-08-29 10:42\nHammer $21.99\nScrews $8.49\nPaint $28.49\nSUBTOTAL $58.97\nTAX $4.87\nTOTAL $63.84\nCARD $63.84\n\nTHANK YOU\n",
+   "ms": 206
+  },
+  {
+   "image": "09-noisy.jpg",
+   "text": "Ear PINE HARDWARE a\nSesian 02 Sample Road: nd\nReceipt #7:200317 «lo\n2026-08-29 10:42 0 cna\nCL Heleer SE der $21.99\noSerews: on Flinn lL 0e8049\nPAINE. Caen De 608.40\nCOSUBTOTAL SEIT dsgep\nCATE EE eg\nCOTOTAL: dn 46308\nCems ea\n",
+   "ms": 640
+  },
+  {
+   "image": "09-rotated.jpg",
+   "text": "PINE HARDWARE\n22 Sample Road\nReceipt #T-20931\n2026-08-29 10:42\nHammer $21.99\nScrews $8.49\npaint we\nSUBTOTAL $8.97\nEe $4.87\nTOTAL oe\nCARD $63.84\nTHANK YOU\n",
+   "ms": 183
+  },
+  {
+   "image": "09-low_resolution.jpg",
+   "text": "PINE HARDWARE\n\n22 sample Road\nReceipt #T-20831\n2026-08-29 10:42\nHanmer $21.99\nScrews, 58.49\nPaint $28.49\nSUBTOTAL $58.97\n™ 54.87\nTora $63.84\ncaro $63.84\n\nTHANK YoU\n",
+   "ms": 109
+  },
+  {
+   "image": "10-clean.jpg",
+   "text": "KESTREL BOOKS\n\n22 Sample Road\nReceipt #7731\n13 Sep 2026 10:42\nAtlas £24.99\nNotebook £8.99\nPens £8.99\nTOTAL £42.97\nCARD £42.97\n\nTHANK YOU\n",
+   "ms": 172
+  },
+  {
+   "image": "10-noisy.jpg",
+   "text": "CT KeSTREL BOOKS\ni iio9 Sample Road. nels\nRecelpraThL nT we\n7135p 2026 10:42 wn\nCAs a aes\n< Notebook: oT LC EEIe0\nPens hel £B,99\n: TOTAL . oe £42.97\nca a £42.97\n. Sa THANK YOU\n",
+   "ms": 631
+  },
+  {
+   "image": "10-rotated.jpg",
+   "text": "KESTREL BOOKS\n22 Sample Road\nReceipt #7731\n13 Sep 2026 10:47\nAtlas ons\nNotebook 2.46\nPens £8.99\nTOTAL £42.97\nCARD £42.09\nTHANK You\n",
+   "ms": 159
+  },
+  {
+   "image": "10-low_resolution.jpg",
+   "text": "KESTREL BOOKS\n\n22 sample Road\nReceipt #7731\n13 Sep 2026 10:42\nAtlas £24.99\nNotebook £8.99\nPens £8.99\nTora £42.97\nca £42.97\n\nTHANK YoU\n",
+   "ms": 90
+  },
+  {
+   "image": "11-clean.jpg",
+   "text": "RIVERSIDE PHARMACY\n22 Sample Road\n\nReceipt #R-55092\n\nBandages $11.20\nVitamins $20.00\nSUBTOTAL $31.20\nTAX $0.00\nTOTAL $31.20\nCARD $31.20\n\nTHANK YOU\n",
+   "ms": 181
+  },
+  {
+   "image": "11-noisy.jpg",
+   "text": "SiC RIVERSIDE PHARMACY | oc\ncto on sample Road nu\nReceipt #R-55692 oa\nBandages 0 oe\nVitamins: ooo 620.007\nSUBTOTAL Ch ois aaron\nSARK BR $0.00\nCFOTAL. ooh e310\nCARDS EER ange\n",
+   "ms": 532
+  },
+  {
+   "image": "11-rotated.jpg",
+   "text": "RIVERSIDE PHARMACY\n22 Sample Road\nReceipt #R-55092\nBandages ¢11.20\nVitamins $20.00\nSUBTOTAL $31.20\nTAX $0.00\nTOTAL $31.20\nCARD $31.20\nTHANK YOU\n",
+   "ms": 172
+  },
+  {
+   "image": "11-low_resolution.jpg",
+   "text": "RIVERSIDE PHARMACY\n22 sample Road\n\nReceipt #R-55092\n\nBandages $11.20\nVitamins 520.00\nSUBTOTAL $31.20\n™ 50.00\nTora $31.20\ncaro $31.20\n\nTHANK YoU\n",
+   "ms": 97
+  },
+  {
+   "image": "12-clean.jpg",
+   "text": "LUNA BAKERY\n\n22 Sample Road\n10/25/2026 10:42\nSourdough $9.00\nCroissant x3 $9.00\nSUBTOTAL $18.00\nTAX $1.49\nTOTAL $19.49\nCARD $19.49\n\nTHANK YOU\n",
+   "ms": 177
+  },
+  {
+   "image": "12-noisy.jpg",
+   "text": "OMA BAKERY ©\nides S590 Sample Road. nn\n“ive/assae2e aesdz\n“Cisourdaugh © Te ee\nCroissant x3 ui 600007\nSPBTOTAL. on iaigiee\nTAC a eA\nCOTOTAL Yo oo $1949\na THANK YOU He\n",
+   "ms": 584
+  },
+  {
+   "image": "12-rotated.jpg",
+   "text": "LUNA BAKERY\n27 Sample Road\n10/25/2026 10:42\nsourdough op\nCroissant x3 8-50\nSUBTOTAL\n2 $1.49\nip $19.49\nCARD $19.49\nTHANK YOU\n",
+   "ms": 158
+  },
+  {
+   "image": "12-low_resolution.jpg",
+   "text": "LUNA BAKERY\n\n22 sample Road\n10/25/2026 10:42\nSourdough 59.60\nCroissant x3 59.60\nSUBTOTAL $18.00\n™ 51.49\nTora $19.49\ncaro $19.49\n\nTHANK YoU\n",
+   "ms": 95
+  }
+ ]
+}
