@@ -3,11 +3,102 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#172322" />
-    <title>ExtractAI — Document evidence studio</title>
+    <meta name="theme-color" content="#111216" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23242639'/%3E%3Cpath d='M22 8H11v16h11M11 16h9' fill='none' stroke='%23b4baff' stroke-width='3'/%3E%3C/svg%3E"
+    />
+    <title>ExtractAI — Invoice review desk</title>
   </head>
   <body>
-    <div id="app"></div>
+    <header>
+      <a class="wordmark" href="#" aria-label="ExtractAI home"
+        ><span class="mark">E</span> Extract<span>AI</span></a
+      ><span class="header-note"
+        ><i></i> LOCAL PROCESSING
+        <a
+          href="https://github.com/caiquesbrito/ExtractAI"
+          target="_blank"
+          rel="noreferrer"
+          >GitHub source ↗</a
+        ></span
+      >
+    </header>
+    <main>
+      <section class="intro">
+        <h1>Invoice review <em>desk</em></h1>
+        <div class="intro-copy">
+          Compare the source invoice with editable extracted values. Resolve
+          validation flags before exporting.
+        </div>
+      </section>
+      <section class="toolbar">
+        <div class="doc-label">
+          <span class="live"></span
+          ><span id="docname" title="Document name"
+            >Northline invoice · sample</span
+          >
+        </div>
+        <label class="upload"
+          >Upload invoice<input
+            id="file"
+            type="file"
+            accept=".pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff,application/pdf,image/*" /></label
+        ><button id="sample" class="quiet">Load sample</button
+        ><span class="local-tag">OCR · ON DEVICE</span>
+      </section>
+      <section class="workspace">
+        <article class="paper-panel">
+          <div class="panel-heading">
+            <h2>Invoice source</h2>
+            <span id="source-type" class="micro">RENDERED INVOICE</span>
+          </div>
+          <div class="paper-stage" id="paper">
+            <img
+              id="preview"
+              src="./sample-invoice.svg"
+              alt="Sample invoice from Northline Studio to Juniper House Cafe"
+            />
+          </div>
+          <div class="paper-foot">
+            <span>Source file · <span id="file-meta">SVG specimen</span></span
+            ><span>Verify values against document</span>
+          </div>
+        </article>
+        <article class="extract-panel">
+          <div class="panel-heading">
+            <h2>Extracted fields</h2>
+            <span id="confidence" class="confidence">READY</span>
+          </div>
+          <div class="status-line" id="status" role="status">
+            <span class="status-dot"></span><span>Preparing sample…</span>
+          </div>
+          <div class="fields" id="fields"></div>
+          <div id="flags" class="flags"></div>
+          <div class="actions">
+            <button id="vision" class="export vision">
+              Extract with Gemini</button
+            ><button id="json" disabled class="export">
+              Export JSON <span>↗</span></button
+            ><button id="csv" disabled class="export secondary">
+              Export CSV <span>↗</span>
+            </button>
+          </div>
+          <p class="privacy">
+            Files stay on this device unless you choose Gemini extraction. That
+            sends a JPEG of this document’s first page to the configured
+            OpenRouter endpoint.
+          </p>
+        </article>
+      </section>
+      <footer>
+        <span>EXTRACTAI <span class="muted">/</span> REVIEW DESK</span
+        ><span
+          >PDF TEXT + TESSERACT OCR <span class="muted">·</span> ENGLISH
+          MODEL</span
+        >
+      </footer>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

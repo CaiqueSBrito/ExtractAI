@@ -1,4 +1,4 @@
-# ExtractAI — document evidence studio
+# ExtractAI — Invoice review desk
 
 ExtractAI is a browser-first invoice and receipt review bench. It reads selectable text from PDFs and uses a locally hosted Tesseract.js English worker for image documents and scanned PDF pages. Extracted values remain editable beside the original paper proof; flagged or incomplete results can be corrected before JSON or CSV export.
 
